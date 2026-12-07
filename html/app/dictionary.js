@@ -2132,9 +2132,9 @@ const vbrDictionary = {
             "examples":["https://doi.org/10.1093/nar/gkab996", "https://zenodo.org/record/1234567"]
         },
         "samp_store_dur":{
-            "def":"How long has the sample been in storage at time of final sample processing and/or library prep (in hours)",
+            "def":"How long has the sample been in storage at time of final sample processing and/or library prep (in days)",
             "fmt":["number"],
-            "range":[0,1000000]
+            "range":[0,50000]
         },
         "control_library_uid":{
             "def":"Library identifier of linked control. This can be a semicolon separated list, if there are multiple controls associated with the library/processed sample. This field is to be populated for experimental libraries/processed samples, not for control libraries/processed samples. This field is to link to an experimental libary/processed sample to any control libraries/processed samples that were generated in association with the experimental library/processed sample.",
